@@ -1,1 +1,2 @@
-# Project
+# Unsupervised Multimodal RAG for Vision Language Models
+This study introduces a unified multimodal RAG framework that is fundamentally different from existing approaches because it eliminates the need for human‑labeled preference data, replaces brittle single‑pass reasoning with an adaptive agentic loop, and directly tackles multimodal misalignment through contrastive evidence scoring. By combining unsupervised preference pair generation, CLIP‑based retrieval, and an iterative self‑verification mechanism, the system learns to prefer high‑quality evidence, question its own outputs, and refine its reasoning without external supervision.”
